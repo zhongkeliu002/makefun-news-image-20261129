@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""News-image entry for make.fun bounty news-image-20261129.
+"""Entry for the make.fun news-image bounty (news-image-20261129).
 
-Copies the repository's entry.png to /output/entry.png (or the directory
-named by MAKEFUN_OUTPUT_DIR, else ./out/entry.png for local testing).
-Standard library only, no network, fully deterministic: the output bytes
-are an exact copy of the bundled image, so two runs write identical bytes.
+Takes the entry.png bundled in this repository and places a copy at
+/output/entry.png (or in the directory MAKEFUN_OUTPUT_DIR names; when
+neither exists, ./out beside this file is used for a local trial run).
+Only the standard library is used, nothing is fetched from the network,
+and the result is fully deterministic: the bytes written out are exactly
+the bytes of the bundled image, so repeated runs produce identical files.
 """
 
 import os
